@@ -40,6 +40,7 @@
 | [0326-power-of-three](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0371-sum-of-two-integers) |
+| [0509-fibonacci-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0509-fibonacci-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
@@ -102,6 +103,7 @@
 | [0231-power-of-two](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
 | ------- |
@@ -130,4 +132,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
