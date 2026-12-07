@@ -14,6 +14,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0066-plus-one](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0485-max-consecutive-ones) |
@@ -65,6 +66,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -84,6 +86,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 ## Greedy
 |  |
 | ------- |
@@ -130,6 +133,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
@@ -147,4 +151,12 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0509-fibonacci-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
