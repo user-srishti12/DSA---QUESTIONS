@@ -27,6 +27,7 @@
 | [0231-power-of-two](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0371-sum-of-two-integers) |
+| [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 ## Enumeration
 |  |
 | ------- |
@@ -65,6 +66,7 @@
 | ------- |
 | [0015-3sum](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0015-3sum) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
+| [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Simulation
 |  |
@@ -95,6 +97,7 @@
 | [0020-valid-parentheses](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
+| [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 ## Trie
 |  |
 | ------- |
@@ -127,6 +130,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0013-roman-to-integer) |
+| [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
 | ------- |
