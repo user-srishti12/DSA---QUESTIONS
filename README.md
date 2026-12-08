@@ -48,6 +48,7 @@
 | [0326-power-of-three](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0371-sum-of-two-integers) |
+| [0412-fizz-buzz](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0509-fibonacci-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -80,6 +81,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/1929-concatenation-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
@@ -111,6 +113,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
+| [0412-fizz-buzz](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0412-fizz-buzz) |
 ## Trie
 |  |
 | ------- |
