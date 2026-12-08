@@ -19,6 +19,7 @@
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0485-max-consecutive-ones) |
@@ -30,6 +31,7 @@
 | ------- |
 | [0136-single-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
@@ -66,6 +68,7 @@
 | [0027-remove-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sorting
@@ -92,6 +95,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0704-binary-search) |
 ## Divide and Conquer
@@ -173,4 +177,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
