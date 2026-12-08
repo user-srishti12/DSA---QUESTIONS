@@ -21,6 +21,7 @@
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0704-binary-search) |
@@ -70,6 +71,7 @@
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sorting
 |  |
@@ -78,6 +80,7 @@
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0414-third-maximum-number) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -97,6 +100,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
@@ -152,6 +156,7 @@
 | [0013-roman-to-integer](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
