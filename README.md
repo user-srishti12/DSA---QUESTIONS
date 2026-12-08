@@ -47,6 +47,7 @@
 | [0050-powx-n](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
@@ -69,6 +70,7 @@
 | [0027-remove-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -155,6 +157,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
@@ -189,5 +192,6 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
