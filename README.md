@@ -128,6 +128,7 @@
 | [0344-reverse-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0412-fizz-buzz) |
+| [0796-rotate-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0796-rotate-string) |
 ## Trie
 |  |
 | ------- |
@@ -144,6 +145,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
