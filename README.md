@@ -21,6 +21,7 @@
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0414-third-maximum-number) |
@@ -118,6 +119,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0334-increasing-triplet-subsequence) |
 ## String
 |  |
 | ------- |
@@ -205,4 +207,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0278-first-bad-version) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
