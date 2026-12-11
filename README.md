@@ -79,6 +79,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0412-fizz-buzz) |
 | [0796-rotate-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0796-rotate-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
