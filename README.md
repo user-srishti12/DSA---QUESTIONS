@@ -20,6 +20,7 @@
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
@@ -35,6 +36,7 @@
 | [0136-single-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0371-sum-of-two-integers) |
@@ -52,6 +54,7 @@
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0371-sum-of-two-integers) |
@@ -86,6 +89,7 @@
 | [0015-3sum](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
+| [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
@@ -105,6 +109,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
@@ -169,6 +174,7 @@
 | [0013-roman-to-integer](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
