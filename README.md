@@ -90,6 +90,7 @@
 | [0015-3sum](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
+| [0242-valid-anagram](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -135,6 +136,7 @@
 | [0020-valid-parentheses](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
+| [0242-valid-anagram](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0412-fizz-buzz) |
@@ -175,6 +177,7 @@
 | [0013-roman-to-integer](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
