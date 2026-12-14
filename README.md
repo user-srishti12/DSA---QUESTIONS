@@ -17,6 +17,7 @@
 | [0136-single-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0189-rotate-array) |
@@ -111,6 +112,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0287-find-the-duplicate-number) |
