@@ -29,6 +29,7 @@
 | [0414-third-maximum-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/1929-concatenation-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -119,6 +120,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/user-srishti12/DSA---QUESTIONS/tree/master/1539-kth-missing-positive-number) |
 ## Divide and Conquer
 |  |
 | ------- |
